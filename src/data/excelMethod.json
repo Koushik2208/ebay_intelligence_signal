@@ -1,0 +1,464 @@
+[
+  {
+    "Item": "Formula",
+    "Rule / Specification": "Base = 0.25·Relevance + 0.25·Impact + 0.20·Reach + 0.15·Credibility + 0.15·Scope",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "",
+    "Rule / Specification": "Score = 100 × Base × (0.60 + 0.40 × 0.5^(age_hours / 24.0)); age measured from feed snapshot time",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "Weights Applied",
+    "Rule / Specification": "Relevance 25% · Impact 25% · Reach 20% · Credibility 15% · Scope 15%",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "Relevance Gate",
+    "Rule / Specification": "Relevance below 0.30 → excluded (score set to 0.0)",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "Critical Override",
+    "Rule / Specification": "Impact rating 5 and Relevance 1.0 and age ≤ 72h → score pinned to 99.0",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "Misinformation Override",
+    "Rule / Specification": "Claim verified false and Reach ≥ 0.70 and eBay named directly → score raised to at least 85.0",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "Story Clustering",
+    "Rule / Specification": "Headlines with token Jaccard similarity ≥ 0.30 are grouped into single stories; top representative article ranked on dashboard",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "1. Relevance Tiers",
+    "Rule / Specification": "eBay subject: 1.00 · Competitor: 0.70 · Venue/Industry: 0.50 · Incidental: 0.20 · Priority bonus: +0.20",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "2. Credibility Tiers",
+    "Rule / Specification": "Major Wire/News: 1.00 · Trade Press: 0.80 · Blog: 0.50 · Wire/PR: 0.30 · Corroboration step: +0.10 (max +0.20) · Unverified mult: 0.70",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "3. Reach / Trajectory",
+    "Rule / Specification": "Reach = 0.50 × outlet percentile + 0.30 × velocity + 0.20 × audience weight · Sellers/Regulators: 1.00 · Buyers: 0.80 · General: 0.50",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "4. Scope Tiers",
+    "Rule / Specification": "Global: 1.00 · Multi-market: 0.80 · Core market (US/UK/DE/AU): 0.70 · Non-core: 0.50 · Local: 0.30",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "5. Impact Tiers",
+    "Rule / Specification": "Level 5 (Legal/Outage/Breach): 1.00 · Level 4 (Threatens KPI/Safety): 0.75 · Level 3 (Product/Strategy): 0.50 · Level 2 (Routine Market): 0.25 · Level 1 (Trivia/Curiosity): 0.00",
+    "__EMPTY": "",
+    "__EMPTY_1": ""
+  },
+  {
+    "Item": "Domain / Source",
+    "Rule / Specification": "Credibility Tier",
+    "__EMPTY": "Audience Tier",
+    "__EMPTY_1": "Classification Type"
+  },
+  {
+    "Item": "aa.com.tr",
+    "Rule / Specification": 1,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Wire service"
+  },
+  {
+    "Item": "arxiv.org",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Academic preprint"
+  },
+  {
+    "Item": "bbc.co.uk",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major news"
+  },
+  {
+    "Item": "bbc.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major news"
+  },
+  {
+    "Item": "bloomberg.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major business news"
+  },
+  {
+    "Item": "businessinsider.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major business news"
+  },
+  {
+    "Item": "bytestart.co.uk",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Small-business blog"
+  },
+  {
+    "Item": "channelx.world",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Seller trade press"
+  },
+  {
+    "Item": "cnbc.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major business news"
+  },
+  {
+    "Item": "cxnetwork.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Industry blog"
+  },
+  {
+    "Item": "digitalcommerce360.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "E-commerce trade press"
+  },
+  {
+    "Item": "eastrennews.co.uk",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Local news"
+  },
+  {
+    "Item": "ebayinc.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Company (owned channel)"
+  },
+  {
+    "Item": "exchange4media.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Media trade press"
+  },
+  {
+    "Item": "explainx.ai",
+    "Rule / Specification": 0.3,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Blog"
+  },
+  {
+    "Item": "finance.yahoo.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Financial news"
+  },
+  {
+    "Item": "flipit.money",
+    "Rule / Specification": 0.3,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Blog"
+  },
+  {
+    "Item": "github.blog",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Company blog"
+  },
+  {
+    "Item": "in.investing.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Financial data"
+  },
+  {
+    "Item": "independent.co.uk",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major news"
+  },
+  {
+    "Item": "inkl.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Aggregator (republished)"
+  },
+  {
+    "Item": "insurancejournal.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Insurance trade press"
+  },
+  {
+    "Item": "investing.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Financial data"
+  },
+  {
+    "Item": "investorplace.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Investor commentary"
+  },
+  {
+    "Item": "ketv.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Local TV news"
+  },
+  {
+    "Item": "kmph.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Local TV news"
+  },
+  {
+    "Item": "marketwatch.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major business news"
+  },
+  {
+    "Item": "mashable.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Tech news"
+  },
+  {
+    "Item": "nbcnews.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major news"
+  },
+  {
+    "Item": "newsandstar.co.uk",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Local news"
+  },
+  {
+    "Item": "nytimes.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major news"
+  },
+  {
+    "Item": "openpr.com",
+    "Rule / Specification": 0.3,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Press-release wire"
+  },
+  {
+    "Item": "otia.com",
+    "Rule / Specification": 0.3,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Blog"
+  },
+  {
+    "Item": "pluang.com",
+    "Rule / Specification": 0.3,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Investing app content"
+  },
+  {
+    "Item": "reuters.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Wire service"
+  },
+  {
+    "Item": "shopify.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Vendor content"
+  },
+  {
+    "Item": "si.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Sports / collectibles media"
+  },
+  {
+    "Item": "sidmouthherald.co.uk",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Local news"
+  },
+  {
+    "Item": "simplywall.st",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Investor commentary"
+  },
+  {
+    "Item": "somersetcountygazette.co.uk",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Local news"
+  },
+  {
+    "Item": "sportscollectorsdaily.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Collectibles blog"
+  },
+  {
+    "Item": "standard.co.uk",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "National news"
+  },
+  {
+    "Item": "stocktitan.net",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "SEC filing digest"
+  },
+  {
+    "Item": "streetinsider.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Financial news"
+  },
+  {
+    "Item": "superpowerdaily.com",
+    "Rule / Specification": 0.3,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Newsletter"
+  },
+  {
+    "Item": "t.co",
+    "Rule / Specification": 0.3,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Social link"
+  },
+  {
+    "Item": "techcrunch.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major tech news"
+  },
+  {
+    "Item": "theguardian.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major news"
+  },
+  {
+    "Item": "thenextweb.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Tech news"
+  },
+  {
+    "Item": "thesolesupplier.co.uk",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Sneaker media"
+  },
+  {
+    "Item": "thesun.co.uk",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Tabloid"
+  },
+  {
+    "Item": "theverge.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major tech news"
+  },
+  {
+    "Item": "timesofindia.indiatimes.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "National news (India)"
+  },
+  {
+    "Item": "toybook.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Toy trade press"
+  },
+  {
+    "Item": "tradersunion.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Investor commentary"
+  },
+  {
+    "Item": "tradingview.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Financial data"
+  },
+  {
+    "Item": "trefis.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Investor commentary"
+  },
+  {
+    "Item": "ua.news",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.2,
+    "__EMPTY_1": "Regional news (republished)"
+  },
+  {
+    "Item": "valueaddedresource.net",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Seller trade press"
+  },
+  {
+    "Item": "wired.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major tech news"
+  },
+  {
+    "Item": "wornandwound.com",
+    "Rule / Specification": 0.5,
+    "__EMPTY": 0.4,
+    "__EMPTY_1": "Watch blog"
+  },
+  {
+    "Item": "wsj.com",
+    "Rule / Specification": 1,
+    "__EMPTY": 1,
+    "__EMPTY_1": "Major business news"
+  },
+  {
+    "Item": "wwd.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Fashion trade press"
+  },
+  {
+    "Item": "ycombinator.com",
+    "Rule / Specification": 0.8,
+    "__EMPTY": 0.7,
+    "__EMPTY_1": "Tech community"
+  }
+]
